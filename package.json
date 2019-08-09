@@ -5,12 +5,14 @@
   "author": "Nicks Home Computer <vaughnick@gmail.com>",
   "private": true,
   "scripts": {
-    "dev": "webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
-    "start": "npm run dev",
+    "dev": "node init && webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
+    "start": "node init && npm run dev",
     "lint": "eslint --ext .js,.vue src",
-    "build": "node build/build.js"
+    "build": "node init && node build/build.js"
   },
   "dependencies": {
+    "axios": "1.15.2",
+    "socket.io-client": "4.8.3",
     "vue": "^2.5.2"
   },
   "devDependencies": {
